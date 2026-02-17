@@ -1,6 +1,12 @@
 # myapp
+Android
+
+<img width="519" height="887" alt="image" src="https://github.com/user-attachments/assets/4030e885-eab5-4dc4-b871-b7b2aa9c7da9" />
 
 A new Flutter project.
+Web
+
+<img width="854" height="864" alt="image" src="https://github.com/user-attachments/assets/f6c34e9c-7863-449f-8f0d-2531c8f9de2d" />
 
 ## Getting Started
 
